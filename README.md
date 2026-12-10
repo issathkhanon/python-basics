@@ -53,15 +53,16 @@ Open the lessons in order. The setup lesson is a list of terminal commands. Late
 
 23. [Logging](08_python_logging/23_logging.ipynb) — tea-shop messages from debug through critical, saved in `app.log`
 
-## 09 — Threads and processes
+## 09 — Threads, processes, and asyncio
 
-Open the notebook for the picture. Then run the matching script from that folder with `python filename.py`.
+For lessons 24–28, open the notebook for the picture, then run the matching script from that folder with `python filename.py`. Run lesson 28.1 directly in its notebook with Shift+Enter.
 
 24. [Threads](09_python_threads_and_processes/24_learn_threads.ipynb) — two workers start together, and `join` waits
 25. [Processes](09_python_threads_and_processes/25_learn_processes.ipynb) — separate programs, started only when you run the file
 26. [Thread pool](09_python_threads_and_processes/26_learn_thread_pool.ipynb) — `map` for many tasks and `submit` for one call
 27. [Process pool](09_python_threads_and_processes/27_learn_process_pool.ipynb) — the same pool, with one process per task
 28. [One value per call](09_python_threads_and_processes/28_learn_fetching_pages.ipynb) — `map` passes one whole value into each call
+    - 28.1 [Asyncio: a classroom quiz timer](09_python_threads_and_processes/28_01_learn_asyncio.ipynb) — timed reminders with `await`, `create_task()`, and `gather()`
 
 ## 10 — Data validation
 
